@@ -36,10 +36,6 @@ flowchart TD
 
     H --> I[("SQLite Database<br/>daily_sales_summary")]
 
-This diagram illustrates the complete journey from three source CSV files to the final SQLite database.
-### Save and push
-
-```bash
 
 ## Technologies Used
 
