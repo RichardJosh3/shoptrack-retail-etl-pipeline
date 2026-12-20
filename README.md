@@ -35,7 +35,7 @@ flowchart TD
     G --> H["Load to Database"]
 
     H --> I[("SQLite Database<br/>daily_sales_summary")]
-
+```
 
 ## Technologies Used
 
