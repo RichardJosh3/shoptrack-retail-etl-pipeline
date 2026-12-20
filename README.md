@@ -296,3 +296,29 @@ GitHub: [RichardJosh3](https://github.com/RichardJosh3)
 ---
 
 *This project uses synthetic retail sales data for learning and demonstration purposes.*
+
+## Airflow Monitoring and Execution
+
+### 1. Grid View – DAG Execution Status
+
+Displays historical DAG runs and individual task execution statuses.
+
+![Airflow Grid View](screenshots/airflow_grid_view.png)
+
+### 2. Graph View – Workflow Dependencies
+
+Visualises the four tasks and their sequential dependencies.
+
+![Airflow Graph View](screenshots/airflow_graph_view.png)
+
+### 3. Gantt View – Task Execution Timeline
+
+Displays task execution durations and helps identify performance bottlenecks.
+
+![Airflow Gantt View](screenshots/airflow_gantt_view.png)
+
+### 4. SQLite Database Output
+
+Shows the final branch-wise aggregated sales summaries stored in SQLite.
+
+![SQLite Database Output](screenshots/sqlite_database_output.png)
