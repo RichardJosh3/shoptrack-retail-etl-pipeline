@@ -16,26 +16,30 @@ The objective was to automate this process through an Airflow-based ETL pipeline
 
 ## Project Architecture
 
-```text
-              Source CSV Files
-           (North, South, West)
-                     |
-                     v
-              Ingest Files
-                     |
-                     v
-              Validate Data
-                     |
-                     v
-           Combine and Clean
-                     |
-                     v
-             Load to Database
-                     |
-                     v
-                  SQLite
-           daily_sales_summary
-```
+```mermaid
+flowchart TD
+    A["North Sales CSV"]
+    B["South Sales CSV"]
+    C["West Sales CSV"]
+
+    A --> D["Ingest Files"]
+    B --> D
+    C --> D
+
+    D -->|"File paths via XCom"| E["Validate Data"]
+
+    E -->|"Validated file paths via XCom"| F["Combine and Clean"]
+
+    F --> G["Calculate Revenue and Aggregate"]
+
+    G --> H["Load to Database"]
+
+    H --> I[("SQLite Database<br/>daily_sales_summary")]
+
+This diagram illustrates the complete journey from three source CSV files to the final SQLite database.
+### Save and push
+
+```bash
 
 ## Technologies Used
 
