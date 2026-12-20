@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Airflow configuration and metadata
+airflow.cfg
+airflow.db
+airflow.db-shm
+airflow.db-wal
+logs/
+simple_auth_manager_passwords.json.generated
+
+# Generated database
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Generated processed files
+data/processed/
+
+# Backup files
+*.save
+*.bak
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
